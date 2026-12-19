@@ -6,17 +6,22 @@ let guess = 0;
 
 function btnSubmitGuessOnAction() {
 
-    let userGuess = Number(document.getElementById("txtGuess").value);
+    let userGuess = document.getElementById("txtGuess").value;
 
-    if (userGuess === y) {
+    if (userGuess == y) {
 
         Swal.fire({
-            title: "Correct!",
-            text: "You guessed the correct number!",
+            title: "Congratulations!",
             width: 600,
             padding: "3em",
             color: "#716add",
-            background: "#fff url('https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExMDk3OHcwZXV2aWdzOHd0Mmg4Y3J5Nno0am94d3pnNDFlYmhqNnBxbiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/1dMNqVx9Kb12EBjFrc/giphy.gif')"
+            background: "#fff url('https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3cTVudG8xenVwZTJ3MW53dXd4MHF4ZjFueGhhcGZhaHh1cXFqajV2YiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/l3q2Z6S6n38zjPswo/giphy.gif')",
+            backdrop: `
+                rgba(0,0,123,0.4)
+                url("/images/nyan-cat.gif")
+                left top
+                no-repeat
+            `
         });
 
     } else if (userGuess > y) {
@@ -32,3 +37,27 @@ function btnSubmitGuessOnAction() {
     }
 
 }
+
+
+ //let var
+
+
+//const 
+
+ //let custoemr = ["Saman","Kumara","Kavindu"]
+ //console.log(custoemr);
+// console.log(typeof custoemr);
+
+
+
+// custoemr = "Navindu"
+
+// custoemr.push("Kumara")
+
+// console.log(custoemr);
+ //console.log(typeof custoemr);
+
+ // const customer = ["nimal","kamal","saman"]
+// console.log(customer);
+// customer.push("kavindu");
+// console.log(customer);
