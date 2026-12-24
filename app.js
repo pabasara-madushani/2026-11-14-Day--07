@@ -121,3 +121,28 @@
 // let findStudent = studentList.find(student => student.name == "kamal");
 // console.log(findStudent);
 
+
+// ------------------------------ JSON - JavaScript Object Notation -----------------------------
+
+
+fetch('https://fakestoreapi.com/products/')
+    .then(response => response.json())
+    .then(data => {
+        console.log(data);
+
+        let table = document.getElementById("productContainer");
+
+        let tblbody = "";
+
+        data.forEach(element => {
+            tblbody += `
+                <tr>
+                    <td>${element.id}</td>
+                    <td>${element.title}</td>
+                    <td>${element.category}</td>
+                </tr>
+            `;
+        });
+
+        table.innerHTML = tblbody;
+    });
