@@ -1,51 +1,42 @@
+// let y = Math.floor(Math.random() *10) +1;
+// console.log(y);
 
-let y = Math.floor(Math.random() * 10) + 1;
-console.log(y);
+// function btnSubmitGuessOnAction(){
+//     let userGuess =  document.getElementById("txtGuess").value
 
-let guess = 0;
+//     if(userGuess == y){
+//         Swal.fire({
+//   title: "Congratulations!",
+//   width: 600,
+//   padding: "3em",
+//   color: "#716add",
+//   background: "#fff url('https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3cTVudG8xenVwZTJ3MW53dXd4MHF4ZjFueGhhcGZhaHh1cXFqajV2YiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/l3q2Z6S6n38zjPswo/giphy.gif')",
+//   backdrop: `
+//     rgba(0,0,123,0.4)
+//     url("/images/nyan-cat.gif")
+//     left top
+//     no-repeat
+//   `
+// });
+//     }else if(userGuess > y){
+//         guess++;
+//         alert("Your guess is too high! Try again.");
+//     }else{
+//         guess++;
+//         alert("Your guess is too low! Try again.");
+//     }
 
-function btnSubmitGuessOnAction() {
-
-    let userGuess = document.getElementById("txtGuess").value;
-
-    if (userGuess == y) {
-
-        Swal.fire({
-            title: "Congratulations!",
-            width: 600,
-            padding: "3em",
-            color: "#716add",
-            background: "#fff url('https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3cTVudG8xenVwZTJ3MW53dXd4MHF4ZjFueGhhcGZhaHh1cXFqajV2YiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/l3q2Z6S6n38zjPswo/giphy.gif')",
-            backdrop: `
-                rgba(0,0,123,0.4)
-                url("/images/nyan-cat.gif")
-                left top
-                no-repeat
-            `
-        });
-
-    } else if (userGuess > y) {
-
-        guess++;
-        alert("Your guess is too high! Try again.");
-
-    } else {
-
-        guess++;
-        alert("Your guess is too low! Try again.");
-
-    }
-
-}
+// }
 
 
- //let var
+//
+// let var
 
 
 //const 
 
- //let custoemr = ["Saman","Kumara","Kavindu"]
- //console.log(custoemr);
+// let custoemr = ["Saman","Kumara","Kavindu"]
+// console.log(custoemr);
 // console.log(typeof custoemr);
 
 
@@ -55,13 +46,13 @@ function btnSubmitGuessOnAction() {
 // custoemr.push("Kumara")
 
 // console.log(custoemr);
- //console.log(typeof custoemr);
+// console.log(typeof custoemr);
 
- // const customer = ["nimal","kamal","saman"]
+
+// const customer = ["nimal","kamal","saman"]
 // console.log(customer);
 // customer.push("kavindu");
 // console.log(customer);
-
 
 // ----------------- arrylist -----------------------------
 // -push and reverse methods
@@ -77,6 +68,7 @@ function btnSubmitGuessOnAction() {
 // console.log(customerList);
 // customerList.reverse();
 // console.log(customerList);
+
 
 //- filter method
 // const productList = [
@@ -100,3 +92,32 @@ function btnSubmitGuessOnAction() {
 // let inStockProductList2 = productList.filter(product => product.inStock == true);
 
 // console.log(inStockProductList2);
+
+
+// - sort method
+
+// const leterList = ["c","a","b","f","e"]
+// console.log(leterList);
+
+// leterList.sort();
+// console.log(leterList);
+
+// -map method
+
+// const salaryList = [10000,20000,30000,40000,50000]
+// console.log(salaryList);
+
+// let newSalaryList = salaryList.map(salary => salary * 2);
+// console.log(newSalaryList);
+
+
+// -find method
+// const studentList = [
+//     {name:"kamal",age:20},
+//     {name:"nuwan",age:22},
+//     {name:"kasun",age:21}
+// ]
+
+// let findStudent = studentList.find(student => student.name == "kamal");
+// console.log(findStudent);
+
