@@ -61,3 +61,42 @@ function btnSubmitGuessOnAction() {
 // console.log(customer);
 // customer.push("kavindu");
 // console.log(customer);
+
+
+// ----------------- arrylist -----------------------------
+// -push and reverse methods
+// const customerList = [];
+
+// customerList.push(1);
+// customerList.push(2);
+// customerList.push(3);
+// customerList.push(4);
+// customerList.push(5);
+
+
+// console.log(customerList);
+// customerList.reverse();
+// console.log(customerList);
+
+//- filter method
+// const productList = [
+//     {name:"bun",inStock:true,price:50},
+//     {name:"milk",inStock:false,price:100},
+//     {name:"egg",inStock:true,price:10},
+//     {name:"bread",inStock:false,price:80},
+//     {name:"butter",inStock:true,price:150}
+// ]
+
+// let inStockProductList = productList.filter(
+//     function (product) {
+//         return productFilter(product)
+//     }
+// );
+// function productFilter(product){
+//     return product.inStock == true;
+// }
+// console.log(inStockProductList);
+
+// let inStockProductList2 = productList.filter(product => product.inStock == true);
+
+// console.log(inStockProductList2);
